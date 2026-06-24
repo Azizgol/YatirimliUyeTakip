@@ -1,0 +1,23 @@
+{
+  "name": "yatirimli-uye-takip",
+  "version": "1.0.0",
+  "description": "Üye Takip Sistemi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "multer": "^2.2.0",
+    "pg": "^8.22.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "acorn": "^8.16.0"
+  }
+}

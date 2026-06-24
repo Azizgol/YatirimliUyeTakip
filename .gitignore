@@ -1,0 +1,13 @@
+# Bağımlılıklar
+node_modules/
+
+# Veritabanı (canlı veri — koddan ayrı tutulur, asla commit edilmez)
+crm-data.json
+*.json.bak
+
+# Ortam değişkenleri (gizli)
+.env
+
+# Sistem
+.DS_Store
+*.log
